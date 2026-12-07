@@ -56,6 +56,22 @@ docker compose down
 
 All exposed ports bind to loopback. The project has its own Compose network and database volume, so other portfolio projects can remain running. This is a trusted local single-instance app with no authentication.
 
+## How the AI helps
+
+The Workbench turns uploaded logs into a timeline. When you want help deciding
+where to look next, you can preview the selected log excerpts and send them
+to OpenAI through Spring AI. The model returns possible explanations, links
+them to specific evidence, and suggests what to check next.
+
+For example, the bundled checkout incident shows payment timeouts followed
+by order cancellations and inventory releases. The AI might suggest checking
+whether the payment service could reach the processor at the time. That gives
+the engineer a concrete next step while leaving the cause of the timeout open.
+
+The Workbench checks that each citation refers to an excerpt sent to the
+model. You can open the original log line, decide whether it supports the
+hypothesis, and record your review.
+
 ## Enable real AI analysis
 
 1. Create an API key in your OpenAI API account: https://platform.openai.com/api-keys
