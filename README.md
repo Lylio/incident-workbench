@@ -1,4 +1,4 @@
-# AI Incident Investigation Workbench
+# AI Incident Investigation Workbench 🧩
 
 An evidence-first workspace for investigating failures across services. Import logs, reconstruct an incident timeline, follow trace IDs, inspect original source lines and ask Spring AI/OpenAI for hypotheses linked to selected evidence. Record your review decisions and export the investigation.
 
